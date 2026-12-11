@@ -3,172 +3,172 @@
     "estate": "盛緻苑",
     "file": "status-shing-chi-a-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-shing-chi-a-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 340,
     "available": 207,
-    "sha256": "c17e54c956e50b39348c34e1f100ac8b99ae952b6eba13ad209558b68d169feb"
+    "sha256": "865792764d597797d971483f2019d827db1c82a091174f9d7732d42850cb87dc"
   },
   {
     "estate": "盛緻苑",
     "file": "status-shing-chi-b-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-shing-chi-b-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 270,
     "available": 151,
-    "sha256": "9523ec55675e38f4e7eef2d87304f3df6f930683ed89f9b4a2118ad6880996aa"
+    "sha256": "72fe37e6a5e3b6411a8940ec5f25216113a0fe865bf5ed8e44a1dfe132bd0524"
   },
   {
     "estate": "匯熙苑",
     "file": "status-wui-hei-a-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-wui-hei-a-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 65,
     "available": 44,
-    "sha256": "b78bf3bb1668460aeb229d95e761c12a30e15a1fe2361772d31a52e58a40f11c"
+    "sha256": "9e2d091159709f6a0ae9dedcb857fb6bd74352db906549bf5a5471290e327efb"
   },
   {
     "estate": "匯熙苑",
     "file": "status-wui-hei-b-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-wui-hei-b-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 75,
     "available": 56,
-    "sha256": "9d0fcafd5aa587a3395f53d2d703e555a7744fbfdda108212300d3539f9649db"
+    "sha256": "f2cea45922ee4d033f621eb23fa951574b4442c6c7932b0736f0c02632b878f4"
   },
   {
     "estate": "裕豐苑",
     "file": "status-yu-fung-a-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-yu-fung-a-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 13,
     "available": 10,
-    "sha256": "bcd2ff33947c9298c9a0eaf25cd738d4e944d0b63afafd7639191febbf5f6b00"
+    "sha256": "180cc5e841562ada56bff0c64c74ac4976d1ae517c6d57723b01617730daa981"
   },
   {
     "estate": "裕豐苑",
     "file": "status-yu-fung-b-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-yu-fung-b-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 45,
     "available": 35,
-    "sha256": "1ec9a8ee27d5dac518ef48ba60ddd04b67a1a71ccbc6d3d314cfe3d856506613"
+    "sha256": "13ac620e92156beb27257466bf73024fa08fb0eb92b74882421167fcfc0825c8"
   },
   {
     "estate": "裕豐苑",
     "file": "status-yu-fung-c-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-yu-fung-c-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 49,
     "available": 45,
-    "sha256": "8f52f332897328456c4cb441b9bde6d3aa54b3e58cc74e5d2ad1f2ee1195c13a"
+    "sha256": "2481b1130ff41436ba9686fc2c3719cab783aaa33e73671d620c273159de4594"
   },
   {
     "estate": "裕豐苑",
     "file": "status-yu-fung-d-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-yu-fung-d-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 33,
     "available": 28,
-    "sha256": "becbbd31176d2b5ad398b72bb727ab1640c7f1fca869f084390233e46e96c13f"
+    "sha256": "d3d6b90bea4dafc62fba9077364cefd6d965b757f6a7c43b61841a38e371a6f1"
   },
   {
     "estate": "朗風苑",
     "file": "status-long-fung-a-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-long-fung-a-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 39,
     "available": 37,
-    "sha256": "f4ab2abe0f0e9e6a9eacbf2fa3102b22f47e35f8aeb6ec9580bb1ed172f21be2"
+    "sha256": "a4249ade316fe0ce06809b57738a55d1cf5044b1c84af836afe145ee6dbbab57"
   },
   {
     "estate": "朗風苑",
     "file": "status-long-fung-b-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-long-fung-b-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 39,
     "available": 34,
-    "sha256": "d719bac16a32dcdf91f7853e1cb3773c54a4267fe17c844fdd1fb11f977f0823"
+    "sha256": "7c904e7b86de6e3e8ed6bd87e8ea020a0408c2941c5b0ab9a0894e2999032ec5"
   },
   {
     "estate": "朗風苑",
     "file": "status-long-fung-c-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-long-fung-c-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 28,
     "available": 25,
-    "sha256": "77a11c254cc2bd882c9109afa9fd769f7af851e0453c10e5be63af508fe840d7"
+    "sha256": "3295efe4ec36842a389a3d3109c65f57d604b846bdc6934fc0f41cb36a6c1887"
   },
   {
     "estate": "朗風苑",
     "file": "status-long-fung-d-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-long-fung-d-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 34,
     "available": 31,
-    "sha256": "adb556e12690c014ef0a7bce93fec46e0f52ba8c49e3294d28138014c04d3b2d"
+    "sha256": "d05f4565b45bdf8468b694edab8e342adbfb839ef1fd1d6dfea0b33aad0f9d07"
   },
   {
     "estate": "啟陽苑",
     "file": "status-kai-yeung-a-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-kai-yeung-a-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 278,
     "available": 123,
-    "sha256": "47215b883bac5ecc5f79ae4994079c509b3cb0b1a27ab9b2a05327c2592f76af"
+    "sha256": "524cc9982d1bd326ecab45fb51d56b4e42d4c5896098080af6b63eaf8887be30"
   },
   {
     "estate": "啟陽苑",
     "file": "status-kai-yeung-b-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-kai-yeung-b-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 472,
     "available": 171,
-    "sha256": "acd7397f0f6458cf706ff2b81dd3f002e12a688bf73f3bd0b1e6d1b5e716db82"
+    "sha256": "04e5636d07df6480091d20c6a3012a73c0054d9047dfe28ac5a9df0e0232930a"
   },
   {
     "estate": "影輝苑",
     "file": "status-ying-fai-a-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-ying-fai-a-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 115,
     "available": 102,
-    "sha256": "f26bf5e49c77b88b87a349cf14b363808b304e5ad84f8dc78b68b562ab784285"
+    "sha256": "ed0e3e30db473e43c30748c88df37889253bfe38d8cdb5c3d8275c7d956c7265"
   },
   {
     "estate": "影輝苑",
     "file": "status-ying-fai-b-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-ying-fai-b-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 105,
     "available": 97,
-    "sha256": "fa36d17142f790268b5507fca0eb74a3d1e026d683e328c7663425985da5af40"
+    "sha256": "79f4ba301ebdd9c701e9960fd380534445563c346c12e14ddd003bf788b357f9"
   },
   {
     "estate": "欣雅苑",
     "file": "status-yan-nga-a-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-yan-nga-a-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 920,
     "available": 739,
-    "sha256": "da372e47d13aadf0d3b3573fb5489f531fda2d17950c44575864738860e04990"
+    "sha256": "f822b014b1a8371f6ae89ccd984b572164cf9791ca7184a198814dbc2422946d"
   },
   {
     "estate": "曉雅苑",
     "file": "status-hiu-nga-a-text.pdf",
     "url": "https://www.housingauthority.gov.hk/mini-site/ssewfc/common/pdf/status/se1/status-hiu-nga-a-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 627,
     "available": 564,
-    "sha256": "0eb4018a6847e35b4d9c738bd12cc1581b895dc95ea1e0b9587fa1d03eb2e8c5"
+    "sha256": "b86502ba5fabb98d13fd87bfbed7c31c9bd7887ee670d273f28f76bdf7f9a7f6"
   },
   {
     "estate": "灝然",
     "file": "status-hemma-sapphire-text.pdf",
     "url": "https://hemmasapphire.hkhs.com/download/newest_sales_phase1/status-hemma-sapphire-text.pdf",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listed": 596,
     "available": 510,
-    "sha256": "a8f2fba75ee4a720867a729333f296149edcacd4eab34e5c33e4d60c8780c2b7"
+    "sha256": "2c872a8b115eddacc5ced02500e60e5cf15c8706ac73b776671ce5a0f9215e39"
   },
   {
     "estate": "樂嶺軒",
