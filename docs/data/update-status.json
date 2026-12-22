@@ -1,20 +1,20 @@
 {
   "selection": {
-    "lastAttemptAt": "2026-12-21T22:48:55.089723+00:00",
-    "outcome": "success",
-    "runUrl": "https://github.com/herman925/wangfuk-court/actions/runs/50918119208",
+    "lastAttemptAt": "2026-12-22T21:12:41.213750+00:00",
+    "outcome": "failure",
+    "runUrl": "https://github.com/herman925/wangfuk-court/actions/runs/51170956281",
     "lastSuccessAt": "2026-12-21T22:48:55.089723+00:00"
   },
   "lightview": {
-    "lastAttemptAt": "2026-12-21T22:48:55.089723+00:00",
+    "lastAttemptAt": "2026-12-22T21:12:41.213750+00:00",
     "outcome": "failure",
-    "runUrl": "https://github.com/herman925/wangfuk-court/actions/runs/50918119208",
+    "runUrl": "https://github.com/herman925/wangfuk-court/actions/runs/51170956281",
     "lastSuccessAt": "2026-11-19T22:51:30.740816+00:00"
   },
   "sierra": {
-    "lastAttemptAt": "2026-12-21T22:48:55.089723+00:00",
+    "lastAttemptAt": "2026-12-22T21:12:41.213750+00:00",
     "outcome": "success",
-    "runUrl": "https://github.com/herman925/wangfuk-court/actions/runs/50918119208",
-    "lastSuccessAt": "2026-12-21T22:48:55.089723+00:00"
+    "runUrl": "https://github.com/herman925/wangfuk-court/actions/runs/51170956281",
+    "lastSuccessAt": "2026-12-22T21:12:41.213750+00:00"
   }
 }
