@@ -1,11 +1,11 @@
 {
   "latestSalesStatusDocuments": [],
   "register": {
-    "date": "2026-12-21",
-    "url": "https://sierraterrace.hkhs.com/uploads/Sierra-Terrace_ROT_20261221.pdf",
+    "date": "2026-12-29",
+    "url": "https://sierraterrace.hkhs.com/uploads/Sierra-Terrace_ROT_20261229.pdf",
     "title": "成交紀錄冊",
-    "asOf": "2026-12-21",
-    "sha256": "bf0e83ab93a1c46db1cf3ceccde028540184e659d746c1808a8cb672f10bb991",
+    "asOf": "2026-12-29",
+    "sha256": "6cd96da9c4c1b88f40a949f979133138d9f95179c108c3bfa95a56aff1793e63",
     "recordedSpecialIds": [
       "樂嶺軒---11-A2",
       "樂嶺軒---11-A3",
@@ -161,6 +161,7 @@
       "樂嶺軒---27-B4",
       "樂嶺軒---27-B5",
       "樂嶺軒---27-B6",
+      "樂嶺軒---27-C1",
       "樂嶺軒---27-C2",
       "樂嶺軒---27-C6",
       "樂嶺軒---27-C7",
@@ -231,6 +232,7 @@
       "樂嶺軒---4-C6",
       "樂嶺軒---4-C7",
       "樂嶺軒---4-C8",
+      "樂嶺軒---4-C9",
       "樂嶺軒---6-A3",
       "樂嶺軒---6-A6",
       "樂嶺軒---6-A7",
@@ -286,9 +288,7 @@
     "樂嶺軒---13-B4",
     "樂嶺軒---19-C6",
     "樂嶺軒---27-A3",
-    "樂嶺軒---27-C1",
     "樂嶺軒---27-C3",
-    "樂嶺軒---4-C9",
     "樂嶺軒---6-C3"
   ],
   "registerOutsideUserPicked": [
